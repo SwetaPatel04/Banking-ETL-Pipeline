@@ -1,0 +1,43 @@
+{
+  "pipeline_run_ts": "2026-05-14 18:44:13",
+  "source_file": "bronze_transactions.csv",
+  "total_records_raw": 1008,
+  "null_account_id": 25,
+  "null_amount": 0,
+  "null_txn_date": 0,
+  "null_merchant": 0,
+  "negative_amounts": 14,
+  "zero_amounts": 0,
+  "duplicate_txn_ids": 8,
+  "failed_transactions": 202,
+  "pending_transactions": 188,
+  "unknown_merchants": -1009,
+  "dq_gate_results": {
+    "null_account_id": {
+      "value": 25,
+      "threshold": 50,
+      "status": "PASS"
+    },
+    "negative_amounts": {
+      "value": 14,
+      "threshold": 20,
+      "status": "PASS"
+    },
+    "duplicate_txn_ids": {
+      "value": 8,
+      "threshold": 10,
+      "status": "PASS"
+    },
+    "failed_transactions": {
+      "value": 202,
+      "threshold": 100,
+      "status": "INFO"
+    }
+  },
+  "records_after_cleansing": 962,
+  "records_removed": 46,
+  "suspicious_flagged": 35,
+  "cleanse_pass_rate_pct": 95.44,
+  "gold_account_count": 50,
+  "watermark_updated_to": "2026-05-14"
+}
